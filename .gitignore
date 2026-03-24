@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Ignorar configs personales
+src/main/resources/application-*.properties
+
+### PERMITIR las compartidas
+!src/main/resources/application.properties
+!src/main/resources/application-dev.properties
+
