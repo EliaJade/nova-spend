@@ -30,6 +30,9 @@ public class Expense extends Base{
 	// What the user actually typed (e.g., "Spent 20 on a burger")
     @Column(columnDefinition = "TEXT")
     private String rawInput;
+    
+    @Column(nullable = false)
+	private String item;
 	
     //What the ai filtered
 	@Column(nullable = false)
